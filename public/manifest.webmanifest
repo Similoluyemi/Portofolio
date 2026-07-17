@@ -1,0 +1,13 @@
+{
+  "name": "FameCliff Digital Pro",
+  "short_name": "FameCliff",
+  "description": "Founder-led communications, publishing, and creative strategy.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fafaf7",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    { "src": "/favicon.ico", "sizes": "64x64", "type": "image/x-icon" }
+  ]
+}
